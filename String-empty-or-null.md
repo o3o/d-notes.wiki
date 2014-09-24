@@ -1,5 +1,4 @@
-Come  verificare se una stringa e' null or empty
-E' chiesto [qui](http://forum.dlang.org/thread/airencixtruqcagfyvgu@forum.dlang.org#post-mailman.118.1374090368.22075.digitalmars-d-learn:40puremagic.com)
+Come verificare in modo corretto se una stringa e' null or empty.
 
 ## Prima soluzione
 ```
@@ -13,7 +12,7 @@ import std.array;
 if (myString.empty) {}
 ```
 
-# Nota
+## Nota
 Sia che la stringa sia nulla oppure vuota, i due metodi ritornano `true`
 
 Se si esegue il test:
@@ -53,3 +52,7 @@ inoltre e' comunque vuota:
 ```
 assert(nullString.empty);
 ```
+
+## Riferimenti
+* [forum](http://forum.dlang.org/thread/airencixtruqcagfyvgu@forum.dlang.org#post-mailman.118.1374090368.22075.digitalmars-d-learn:40puremagic.com).
+* progetto [string_empty](https://github.com/o3o/d-notes/tree/master/string_empty/app.d)
