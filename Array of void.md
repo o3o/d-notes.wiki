@@ -1,4 +1,4 @@
-# In C++
+## In C++
 Un puntatore di tipo _void_ e' un puntatore speciale:
 
     void* ptr
@@ -45,6 +45,6 @@ int main () {
 
 [Tutorial sui pointer](http://www.cplusplus.com/doc/tutorial/pointers/)
 
-# In D
+## In D
 `void[]` e' un array di bytes simile a `void*` in C++ con la differenza che il
 numero di bytes e' noto. Vedi anche la [domanda sul forum](http://forum.dlang.org/thread/uhlqqyruigazvpyprgaz@forum.dlang.org)
