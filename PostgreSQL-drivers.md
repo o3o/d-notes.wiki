@@ -13,10 +13,10 @@ arsd          |        | Adam Ruppe    | W |     |Si copiano i files
 * **W** Wrapper a libpq
 
 ## Compilare per Win32
-Come indicato pag. 11  di _D Cookbook_:
+La [procedura](https://github.com/o3o/d-notes/wiki/Using-external-libraries-on-Win32) e':
 * Recuperare la libreria pq.dll
-* Convertire in libpq.lib con implib
-* Inglobarlo nel sorgente
+* Ottenere l'_import library_  libpq.lib con implib
+* Inglobare libpq.lib nel sorgente
 
 ### Recuperare la libreria
 * Da [buggins](https://github.com/buggins/ddbc): forse e' gia' convertito in COFF
@@ -24,9 +24,9 @@ Come indicato pag. 11  di _D Cookbook_:
 
 ### Convertire
 Si deve usare implib da _Basic Utilities Package_:
-*  [eseguibili](http://ftp.digitalmars.com/bup.zip)
-*  [help] (http://www.digitalmars.com/ctg/implib.html)
-
+```
+implib /s libpq.dll libpq.lib
+```
 
 ### Inglobarlo
 Si dovrebbe aggiungere al file dub
