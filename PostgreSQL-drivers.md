@@ -11,6 +11,7 @@ arsd          |        | Adam Ruppe    | W |     |Si copiano i files
 
 * **N** Nativo
 * **W** Wrapper a libpq
+
 ## Compilare per Win32
 Come indicato pag. 11  di _D Cookbook_:
 * Recuperare la libreria pq.dll
