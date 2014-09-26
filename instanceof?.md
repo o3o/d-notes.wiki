@@ -13,7 +13,14 @@ if (typeid(obj) == typeid(Class)) {
 }
 ```
 
-oppure creare un wrapper 
+oppure creare un wrapper:
+```D
+bool instanceof(A, B)(B value) {
+   return cast(A)value ? true : false;
+}
+```
+Questo ritorna l' instanza:
+
 ```D
 T instanceof(T)(Object o) if(is(T == class)) {
    return cast(T)o;
