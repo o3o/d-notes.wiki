@@ -89,7 +89,7 @@ Domanda su [SO](http://stackoverflow.com/questions/10062750/call-cc-from-d-langu
 ### Using char*
 E' una domanda nel [forum](http://forum.dlang.org/thread/fmaipqpgjhmnvbpkwxxy@forum.dlang.org) in cui si chiede come comportarsi con le stringhe
 
-### Perche' non si puo' convertire string in `const(char)*`
+### Perche' non si puo' convertire string in const(char)*
 [tratta dal forum](http://forum.dlang.org/thread/jslg97$2lku$1@digitalmars.com)
 
 ```
@@ -105,7 +105,7 @@ void main() {
 ```
 Risponde Davis: 
 
-> Una stringa non e' `const char`, e' un array (`immutable(char)[]`) e passare
+> Una stringa non e' `const char*`, e' un array (`immutable(char)[]`) e passare
 > direttamente una stringa ad una funzione C e' __sbagliato__.
 
 > Le stringhe in D **non** sono zero-terminated, mentre le stringhe _letterali_ si, quindi in tal caso la > stringa e' implicitamente convertita in un `const char*`, e il codice potrebbe funzionare, ma se la  
