@@ -1,5 +1,6 @@
 ## SDL
-* https://github.com/Abscissa/SDLang-D
+* [SDLang-D](https://github.com/Abscissa/SDLang-D)
+
 ## Yaml
 
 ## Ini
@@ -9,7 +10,8 @@
 * [inifiled](https://github.com/burner/inifiled)
 
 ## Varie
-
+* tomld
+* onyx
 
 ## References
 [forum](http://forum.dlang.org/post/lhbjmpfdxevthlgtgaoo@forum.dlang.org)
