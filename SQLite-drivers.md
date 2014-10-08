@@ -10,40 +10,38 @@ Package       |	 Auth          | Win? | Desc
 ## Esempio
 ### arsd
 ```
-   Database db = new Sqlite("../db/ldg.sqlite");
-   ResultSet result = db.query("select id, name, surname, year_of_birth from
-         athlete limit 2;");
+Database db = new Sqlite("../db/ldg.sqlite");
+ResultSet result = db.query("select id, name, surname, year_of_birth from
+      athlete limit 2;");
 
-   foreach(Row line; result) {
-      writefln("%s %s", line[0], line["name"]);
-      At a = At();
-      a.id = to!(long)(line["id"]);
-      a.name = to!string(line["name"]);
-      a.surname = to!string(line["surname"]);
-      a.yob = to!int(line["year_of_birth"]);
-      writeln(a);
-      writeln("ToAA       : ",line.toAA); // restituisce una hash column:value
-      writeln();
-   }
+foreach(Row line; result) {
+   writefln("%s %s", line[0], line["name"]);
+   At a = At();
+   a.id = to!(long)(line["id"]);
+   a.name = to!string(line["name"]);
+   a.surname = to!string(line["surname"]);
+   a.yob = to!int(line["year_of_birth"]);
+   writeln(a);
+   writeln("ToAA       : ",line.toAA); // restituisce una hash column:value
+    writeln();
+}
 ```
 ### Biozic
 ```
-   Database db = Database("../db/ldg.sqlite");
-   Query result = db.query("select id, name, surname, year_of_birth from athlete limit 2;");
+Database db = Database("../db/ldg.sqlite");
+Query result = db.query("select id, name, surname, year_of_birth from athlete limit 2;");
 
-   foreach(Row line; result.rows) {
-      // line[0] e' un Column
-      writeln(typeof(line[0]).stringof);
-
-      writefln("%s %s", line[0], line["name"]);
-
-      At a = At();
-      a.id = line["id"].get!long();
-      a.name = line["name"].get!string;
-      a.surname = line["surname"].get!string();
-      a.yob = line["year_of_birth"].get!int();
-      writeln(a);
-   }
+foreach(Row line; result.rows) {
+   // line[0] e' un Column
+   writeln(typeof(line[0]).stringof);
+   writefln("%s %s", line[0], line["name"]);
+   At a = At();
+   a.id = line["id"].get!long();
+   a.name = line["name"].get!string;
+   a.surname = line["surname"].get!string();
+   a.yob = line["year_of_birth"].get!int();
+   writeln(a);
+}
 ```	
 * Il metodo `query` ritorna una struttura `Query`
 * `Query` ha un insieme di `Row`
