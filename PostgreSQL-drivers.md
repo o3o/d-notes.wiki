@@ -13,7 +13,7 @@ arsd          |        | Adam Ruppe    | W |     |Si copiano i files
 
 ## Compilare per Win32
 La [procedura](https://github.com/o3o/d-notes/wiki/Using-external-libraries-on-Win32) e':
-* Recuperare la libreria pq.dll
+* Recuperare le librerie `libpq.dll` e `libint.dll`
 * Ottenere l'_import library_  libpq.lib con implib
 * Inglobare libpq.lib nel sorgente
 
@@ -21,13 +21,24 @@ La [procedura](https://github.com/o3o/d-notes/wiki/Using-external-libraries-on-W
 * Da [buggins](https://github.com/buggins/ddbc): forse e' gia' convertito in COFF
 * Dall'installazione di pgadmin (C:\Program Files\pgAdmin III\1.18\libpq.dll): e' statica o dinamica?
 
-### Convertire
+### Ottenere import library
 Si deve usare implib da _Basic Utilities Package_:
 ```
 implib /s libpq.dll libpq.lib
 ```
 
-### Inglobarlo
+### Compilare con make
+Il file `libpq.lib` va passato al compilatore come qualunque altra libreria.
+Ad esempio usando arsd:
+```
+dmd src/arsd/*.d src/<myprj>/*.d libpq.lib -oftesr.exe
+```
+Infine  si deve copiare `libpq.dll` e `libint.dll` nella directory dell'eseguibile.
+In Win32 Mars fornisce gia' un `make` ma non va tanto bene,  [GNu make ](http://gnuwin32.sourceforge.net/packages/make.htm) e' migliore.
+
+
+
+### Compilare con dub
 Si dovrebbe aggiungere al file dub
 ```json
 "libs-posix": ["pq"],
@@ -37,6 +48,19 @@ Si dovrebbe aggiungere al file dub
 pero' non sembra funzionare.
 
 (vedi [forum](http://forum.rejectedsoftware.com/groups/rejectedsoftware.dub/thread/799/) ed esempio 
+### Nota per arsd
+Il file `postgresql.d` di arsd contiene
+```
+pragma(lib, "pq");
+```
+e quando si compila per windows il linker genera un warning. Basta toglirlo oppure 
+```
+version(linux) {
+pragma(lib, "pq");
+}
+```
+
+
 
 ## Riferimenti
 [Elenco nel forum](http://forum.dlang.org/thread/qphehyxbbvbmixrreado@forum.dlang.org)
