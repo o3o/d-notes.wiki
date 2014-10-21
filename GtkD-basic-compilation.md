@@ -1,3 +1,4 @@
+# Compilazione
 Vi sono due possibilita' per compilare un progetto con Gtk (come del resto per ogni altro progetto)
 * Usare Dub
 * Usare make 
@@ -10,7 +11,7 @@ Basta aggiungere
 }
 ```
 
-# Make
+## Make in Linux
 E' necessario prima scaricare e compilare gtkD
 ```bash
 $ git clone https://github.com/gtkd-developers/GtkD.git
@@ -18,14 +19,19 @@ $ cd GtkD
 $ make
 ```
 
-una volta compilato si puo' includere la libreria libgtkd-2.a e passare al linker la libreria libdl mediante l'opzione `-L-ldl`. Inoltre si deve indicare dove sono i sorgenti di GtkD mediante l'opzione `-I`
+una volta compilato si puo' includere la libreria libgtkd-2.a e passare al linker la libreria libdl mediante l'opzione `-L-ldl`. 
+
+Inoltre si deve indicare dove sono i sorgenti di GtkD mediante l'opzione `-I`
 
 Il comando e' del tipo:
 ```bash
-$ dmd *.d /home/o3o/d/GtkD/libgtkd-2.a -I/home/o3o/d/GtkD/src -L-ldl -ofbin/hello
+$ dmd *.d /home/o3o/d/GtkD/libgtkd-2.a 
+  -I/home/o3o/d/GtkD/src 
+  -L-ldl 
+  -ofbin/hello
 ```
 
-mentre nel makefile si deve indicare
+Nel makefile si deve quindi indicare
 
 ```makefile
 ## libreria da includere
@@ -36,4 +42,23 @@ INCLUDES += -I$(D_DIR)/GtkD/src
 LDFLAGS = -L-ldl
 ```
 
+## Make in Windows
+TO Do
+
+# Esecuzione in Windows
+E' descritta 
+
+## Prompt di DOS
+All'avvio compare sempre sullo sfondo il prompt di dos.
+Dal [forum](http://forum.dlang.org/post/orqbdfkqmoeahgcoztkj@forum.dlang.org)
+> Questo avviene  perché in windows si dovrebbe dire che al linker che l'eseguibile dovrebbe appartenere al sottosistema Windows. 
+> Normalmente si devono specificare le opzioni appropriate optlink
+
+La soluzione e':
+> Pass the following argument to dmd
+> ```
+> $ dmd.exe -L/SUBSYSTEM:WINDOWS gtkd_app.d
+> ```
+
+La procedura, con riferimento a mingwin, e' descritta anche [in stackoverflow](http://stackoverflow.com/questions/2281514/how-to-hide-command-prompt-for-my-windows-gtk-apps) 
 
