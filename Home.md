@@ -12,11 +12,11 @@
 * Using GDC compiler
 
 ## Win32 
-* Win32 notes 
+* [Win32 notes](Win32 notes)
 
 ## Binding
 * Binding to C
-* SQLite drivers
-* PostgreSQL drivers
-[Using external libraries on Win32](Using external libraries on Win32)
+* [SQLite drivers](SQLite drivers)
+* [PostgreSQL drivers](PostgreSQL drivers)
+* [Using external libraries on Win32](Using external libraries on Win32)
 
