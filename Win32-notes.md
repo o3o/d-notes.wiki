@@ -22,7 +22,7 @@ Dal [forum](http://forum.dlang.org/post/orqbdfkqmoeahgcoztkj@forum.dlang.org)
 La [soluzione](http://forum.dlang.org/post/oyzeygslxcxayagmgmba@forum.dlang.org) e':
 > Pass the following argument to dmd
 > ```
-> $ dmd.exe -L/SUBSYSTEM:WINDOWS gtkd_app.d
+> $ dmd.exe -L/SUBSYSTEM:WINDOWS *.d
 > ```
 
 La procedura, con riferimento a mingwin, e' descritta anche [in stackoverflow](http://stackoverflow.com/questions/2281514/how-to-hide-command-prompt-for-my-windows-gtk-apps)
