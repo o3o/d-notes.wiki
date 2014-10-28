@@ -1,5 +1,5 @@
 ## Premessa
-Da [wiki]()
+Da [wiki](https://en.wikipedia.org/wiki/Dynamic-link_library#Import_libraries)
 > Una libreria statica convenzionale e' aggiunta al programma chiamate durante il linking;
 se due programmi chiamano la stessa routine, la routine è incluso in entrambi i programmi. Con il _dynamic linking_ invece, il codice condiviso viene inserito in un unico file separato. I programmi che chiamano questo file sono collegati ad esso durante l'esecuzione dal sistema operativo.
 
