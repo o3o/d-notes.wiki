@@ -24,7 +24,11 @@ La [procedura](https://github.com/o3o/d-notes/wiki/Using-external-libraries-on-W
 ### Ottenere import library
 Si deve usare implib da _Basic Utilities Package_:
 ```
-implib /s libpq.dll libpq.lib
+implib [switches] libfile [ dllfile | deffile ]
+```
+e quindi:
+```
+implib /s libpq.lib libpq.dll 
 ```
 
 ### Compilare con make
