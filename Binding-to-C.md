@@ -81,6 +81,15 @@ extern(C):
 	void functionOne();
 	void functionTwo();
 ```
+## Da stringhe a char
+```
+string s;
+char* c;
+
+import std.string;
+c = toStringz(s);
+s = to!string(c);
+```
 
 ## Forum 
 ### Call c from D
