@@ -1,6 +1,6 @@
 ## SDLang-D
-Utilizza il linguaggio SDL. Dipende da 
-[SDLang-D](https://github.com/Abscissa/SDLang-D)
+[Libreria SDL] (Simple Declarative Language) per D. Dipende da [libInputVisitor](https://github.com/Abscissa/libInputVisitor)
+
 
 ## Yaml
 Dipende da [tinyendian](https://github.com/kiith-sa/tinyendian).
@@ -10,8 +10,8 @@ Dipende da [tinyendian](https://github.com/kiith-sa/tinyendian).
 ## [ctini](https://github.com/krendil/ctini)
 Dipende da _pegged_. 
 
-## [ini.d](https://github.com/JesseKPhillips/ini.d)
-E' la conversione in github (un solo file) di un [progetto in DProgramming](http://www.dprogramming.com/ini.php) sviluppato da Christopher Miller.
+## ini.d
+E' la [conversione in github](https://github.com/JesseKPhillips/ini.d) (un solo file) di un [progetto in DProgramming](http://www.dprogramming.com/ini.php) sviluppato da Christopher Miller.
 
 ## Dini
 L'[autore](https://github.com/robik) e' lo stesso di [pack-d](https://github.com/robik/pack-d).
