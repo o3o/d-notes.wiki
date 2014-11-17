@@ -38,6 +38,13 @@ Il codice e' abbastanza semplice
   // Print foo.name1 value
   writeln(ini["foo"].getKey("name1"))
 ```
+### Pros
+* Nessuna dipendenza
+
+### Cons
+* Nessun tests
+* Ritorna i valori solo come stringa
+
 
 ## inifiled
 [Libreria](https://github.com/burner/inifiled) per file ini.
