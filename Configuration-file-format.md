@@ -4,6 +4,7 @@
 * Anche in C#
 * Array
 * Conversione di dati
+
 ### Cons
 * Dipendenze
 * Problemi di compilazione
@@ -20,6 +21,7 @@ Dipende da [pegged](https://github.com/PhilippeSigaud/Pegged).
 E' la [conversione in github](https://github.com/JesseKPhillips/ini.d) (un solo file) di un [progetto in DProgramming](http://www.dprogramming.com/ini.php) sviluppato da Christopher Miller.
 ### Pros
 * Nessuna dipendenza
+
 ### Cons
 * Nessun tests
 * No package.d
@@ -37,8 +39,9 @@ Il codice e' abbastanza semplice
   writeln(ini["foo"].getKey("name1"))
 ```
 
-## [inifiled](https://github.com/burner/inifiled)
-Usando degli attibuti pemettere  di serializzare e deserializzare direttamente le strutture su file ini
+## inifiled
+[Libreria](https://github.com/burner/inifiled) per file ini.
+Usando degli attibuti pemettere  di serializzare e deserializzare direttamente le strutture su file ini.
 
 ## Toml
 [Libreria](https://github.com/iccodegr/toml.d) per toml.
@@ -46,6 +49,7 @@ Dipende da [pegged](https://github.com/PhilippeSigaud/Pegged).
 ### Pros
 * Array
 * Conversione di dati
+
 ### Cons
 * Dipendenze
 * Poco diffuso
@@ -57,4 +61,4 @@ Dipende da [pegged](https://github.com/PhilippeSigaud/Pegged).
 [Libreria](https://github.com/onyx-itdevelopment/onyx-config) con un formato strano.
 
 ## References
-[forum](http://forum.dlang.org/post/lhbjmpfdxevthlgtgaoo@forum.dlang.org)
+* [forum](http://forum.dlang.org/post/lhbjmpfdxevthlgtgaoo@forum.dlang.org)
