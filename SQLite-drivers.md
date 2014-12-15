@@ -83,6 +83,3 @@ Generalmente si devono passare al  linker le librerie `sqlite3` e `dl`:
 ```
 dmd -L-ldl -L-lsqlite3 ...
 ```
-
-## Riferimenti
-[Elenco nel forum](http://forum.dlang.org/thread/qphehyxbbvbmixrreado@forum.dlang.org)
