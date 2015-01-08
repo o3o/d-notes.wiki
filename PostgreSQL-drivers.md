@@ -18,6 +18,7 @@ La [procedura](https://github.com/o3o/d-notes/wiki/Using-external-libraries-on-W
 * Inglobare libpq.lib nel sorgente
 
 ### Recuperare la libreria
+* Adam Ruppe nel [forum](http://forum.dlang.org/post/kmuxwgxpkcgqcyyrrpee@forum.dlang.org) fornisce la [libreria](http://arsdnet.net/dcode/pq.lib) gia' convertita.
 * Da [buggins](https://github.com/buggins/ddbc): forse e' gia' convertito in COFF
 * Dall'installazione di pgadmin (C:\Program Files\pgAdmin III\1.18\libpq.dll): e' statica o dinamica?
 
@@ -51,7 +52,8 @@ Si dovrebbe aggiungere al file dub
 ```
 pero' non sembra funzionare.
 
-(vedi [forum](http://forum.rejectedsoftware.com/groups/rejectedsoftware.dub/thread/799/) ed esempio 
+(vedi [forum](http://forum.rejectedsoftware.com/groups/rejectedsoftware.dub/thread/799/) ed esempio)
+
 ### Nota per arsd
 Il file `postgresql.d` di arsd contiene
 ```
@@ -63,8 +65,6 @@ version(linux) {
 pragma(lib, "pq");
 }
 ```
-
-
 
 ## Riferimenti
 [Elenco nel forum](http://forum.dlang.org/thread/qphehyxbbvbmixrreado@forum.dlang.org)
