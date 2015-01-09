@@ -60,7 +60,7 @@ La versione 3.8.6 per processori 32bit x86 con API Win32 (ottobre 2014)  e' [nel
 ### Ottenere import library
 Si deve usare implib da _Basic Utilities Package_:
 ```
-implib /s sqlite3.dll sqlite3.lib
+implib /s sqlite3.lib sqlite3.dll 
 ```
 
 ### Compilare con make
