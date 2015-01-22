@@ -19,6 +19,14 @@ bool instanceof(A, B)(B value) {
    return cast(A)value ? true : false;
 }
 ```
+oppure da [d-idioms](http://p0nce.github.io/d-idioms/#Falsey-values)
+```D
+// Equivalent for Java's instanceof
+if (auto derived = cast(Derived)obj) {
+    // derived only defined in this scope
+    doStuff(derived);
+}
+```
 Questo ritorna l' instanza:
 
 ```D
