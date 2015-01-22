@@ -27,7 +27,8 @@ if (auto derived = cast(Derived)obj) {
     doStuff(derived);
 }
 ```
-Questo ritorna l' instanza:
+
+Infine si puo' creare una funzione generica che ritorna l' instanza:
 
 ```D
 T instanceof(T)(Object o) if(is(T == class)) {
