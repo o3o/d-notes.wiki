@@ -24,7 +24,7 @@
  * [PostgreSQL drivers](PostgreSQL drivers)
 
 * Gtk
- * [Compilazione di GtkD] (GtkD notes)
+ * [Note su GtkD] (GtkD notes)
 
 * Librerie varie
  * [protobuf in D](protobuf in D)
