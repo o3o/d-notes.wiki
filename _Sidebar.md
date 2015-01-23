@@ -10,16 +10,15 @@
  * [Stringa empty o null](String empty or null)
  * Using GDC compiler
 
-## Windows 
-* [Using external libraries on Win32](Using external libraries on Win32)
-* [Win32 notes](Win32 notes)
+* Windows 
+ * [Using external libraries on Win32](Using external libraries on Win32)
+ * [Win32 notes](Win32 notes)
 
-## Binding
-* Binding to C
-* [Using external libraries on Win32](Using external libraries on Win32)
-* [SQLite drivers](SQLite drivers)
-* [PostgreSQL drivers](PostgreSQL drivers)
+* Binding
+ * [Binding to C] (Binding to C)
+ * [Using external libraries on Win32](Using external libraries on Win32)
+ * [SQLite drivers](SQLite drivers)
+ * [PostgreSQL drivers](PostgreSQL drivers)
 
 ## Gtk
 * [Compilazione di GtkD] (GtkD basic compilation)
-
