@@ -63,5 +63,7 @@ La procedura, con riferimento a mingwin, e' descritta anche [in stackoverflow](h
 * [How to disable the DOS window at the start of my program on D](http://forum.dlang.org/post/oyzeygslxcxayagmgmba@forum.dlang.org)
 * [Hide console of gui program coded by gtkD](http://forum.dlang.org/post/xkvdpdsfzevanucrgkud@forum.dlang.org)
 
-## GTK3 HeaderBar sample fails under Windows
-E' descritto in [Vala list](https://mail.gnome.org/archives/vala-list/2014-January/msg00047.html) e accade in Win7 32 bit. 
+## Errore con HeaderBar
+E' descritto in [Vala list](https://mail.gnome.org/archives/vala-list/2014-January/msg00047.html) e accade in Win7 32 bit: se una applicazione ha un oggetto HeaderBar si generara un errore.
+Si risolve installando la [versione di debug](http://win32builder.gnome.org/gtk+-bundle_CONTINUOUS_DEBUG-20131211_win32.zip). 
+Comunque la X sul lato destro e' visualizzata male (come icona mancante)
