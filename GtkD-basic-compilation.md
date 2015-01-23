@@ -1,7 +1,7 @@
-# Compilazione
+# Compilazione con gtkD
 Vi sono due possibilita' per compilare un progetto con Gtk (come del resto per ogni altro progetto)
 * Usare Dub
-* Usare make 
+* Usare make
 
 ## Dub
 Basta aggiungere
@@ -44,7 +44,7 @@ LDFLAGS = -L-ldl
 ## Make in Windows
 TO Do
 
-# Probemi con Windows
+# Problemi con Windows
 ## Prompt di DOS
 All'avvio compare sempre sullo sfondo il prompt di dos.
 Dal [forum](http://forum.dlang.org/post/orqbdfkqmoeahgcoztkj@forum.dlang.org)
@@ -59,6 +59,14 @@ La soluzione e':
 
 La procedura, con riferimento a mingwin, e' descritta anche [in stackoverflow](http://stackoverflow.com/questions/2281514/how-to-hide-command-prompt-for-my-windows-gtk-apps) 
 
+In dub si puo' usare per 32bit:
+```json
+ "dflags-windows-x86": ["-L/SUBSYSTEM:WINDOWS:5.01"],
+```
+e per il 64bit:
+```json
+ "dflags-windows-x86_64": ["-L/SUBSYSTEM:WINDOWS:5.02"],
+```
 ### Riferimenti
 * [How to disable the DOS window at the start of my program on D](http://forum.dlang.org/post/oyzeygslxcxayagmgmba@forum.dlang.org)
 * [Hide console of gui program coded by gtkD](http://forum.dlang.org/post/xkvdpdsfzevanucrgkud@forum.dlang.org)
@@ -67,3 +75,9 @@ La procedura, con riferimento a mingwin, e' descritta anche [in stackoverflow](h
 E' descritto in [Vala list](https://mail.gnome.org/archives/vala-list/2014-January/msg00047.html) e accade in Win7 32 bit: se una applicazione ha un oggetto HeaderBar si generara un errore.
 Si risolve installando la [versione di debug](http://win32builder.gnome.org/gtk+-bundle_CONTINUOUS_DEBUG-20131211_win32.zip). 
 Comunque la X sul lato destro e' visualizzata male (come icona mancante)
+
+# Installazione del runtime 32bit
+Come descritto  nelle [note a Win32](Win32 notes), vi sono diversi posti da cui scaricare il runtime. 
+Il sito ufficiale di GTK+ contiene ancora la versione 3.6, il sito di GtkD contiene la versione 3.10 con il bug sulle HeaderBar.
+L'installazione piu' aggiornata e' quella di [Gnome 32bit] (http://win32builder.gnome.org/). 
+Basta scompattare da qualche parte (es `c:\gtk3`) e quindi aggiungere il percorso al path come descritto [qui](http://www.gtk.org/download/win32_tutorial.php)
