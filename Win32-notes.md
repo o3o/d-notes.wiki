@@ -45,3 +45,4 @@ E' scaricabile da diversi siti:
 * [tarniko GTK+ 3.6.4](http://www.tarnyko.net/dl/)
 * [Sito GTK+ 3.6.4 32 bit](http://www.gtk.org/download/win32.php)
 * [Sito GTK+ 3.6.4 64 bit](http://www.gtk.org/download/win64.php)
+* [Gnome 32bit] (http://win32builder.gnome.org/)
