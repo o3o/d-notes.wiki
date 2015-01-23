@@ -10,7 +10,7 @@
  * [Implentazione di `instanceof`](instanceof?)
  * [Segnali e/o eventi](Signal e o event)
  * [Stringa empty o null](String empty or null)
- * Using GDC compiler
+ * [Compilatore GDC](Using GDC compiler)
 
 * Windows 
  * [Using external libraries on Win32](Using external libraries on Win32)
@@ -24,7 +24,7 @@
  * [PostgreSQL drivers](PostgreSQL drivers)
 
 * Gtk
- * [Compilazione di GtkD] (GtkD basic compilation)
+ * [Compilazione di GtkD] (GtkD notes)
 
 * Librerie varie
  * [protobuf in D](protobuf in D)
