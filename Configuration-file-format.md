@@ -1,3 +1,4 @@
+# SDL
 ## SDLang-D
 [Libreria SDL] (Simple Declarative Language) per D. Dipende da [libInputVisitor](https://github.com/Abscissa/libInputVisitor)
 ### Pros
@@ -9,10 +10,12 @@
 * Dipendenze
 * Problemi di compilazione
 
-## Yaml
+# Yaml
+## D-Yaml
 [YAML parser](https://github.com/kiith-sa/D-YAML) per D.
 Dipende da [tinyendian](https://github.com/kiith-sa/tinyendian).
 
+# Ini
 ## ctini
 [Libreria](https://github.com/krendil/ctini) per file ini.
 Dipende da [pegged](https://github.com/PhilippeSigaud/Pegged). 
@@ -21,7 +24,6 @@ Dipende da [pegged](https://github.com/PhilippeSigaud/Pegged).
 E' la [conversione in github](https://github.com/JesseKPhillips/ini.d) (un solo file) di un [progetto in DProgramming](http://www.dprogramming.com/ini.php) sviluppato da Christopher Miller.
 ### Pros
 * Nessuna dipendenza
-
 ### Cons
 * Nessun tests
 * No package.d
@@ -49,14 +51,16 @@ Il codice e' abbastanza semplice
 ## inifiled
 [Libreria](https://github.com/burner/inifiled) per file ini.
 Usando degli attibuti pemettere  di serializzare e deserializzare direttamente le strutture su file ini.
+## Baussini
+[baussini](https://github.com/BaussProjects/baussini)
 
+# Altro
 ## Toml
 [Libreria](https://github.com/iccodegr/toml.d) per toml.
 Dipende da [pegged](https://github.com/PhilippeSigaud/Pegged). 
 ### Pros
 * Array
 * Conversione di dati
-
 ### Cons
 * Dipendenze
 * Poco diffuso
@@ -67,5 +71,5 @@ Dipende da [pegged](https://github.com/PhilippeSigaud/Pegged).
 ## onyx
 [Libreria](https://github.com/onyx-itdevelopment/onyx-config) con un formato strano.
 
-## References
+# References
 * [forum](http://forum.dlang.org/post/lhbjmpfdxevthlgtgaoo@forum.dlang.org)
