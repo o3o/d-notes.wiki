@@ -1,4 +1,4 @@
-# Compilazione con gtkD
+# Compilazione di progetti con gtkD
 Vi sono due possibilita' per compilare un progetto con Gtk (come del resto per ogni altro progetto)
 * Usare Dub
 * Usare make
@@ -59,7 +59,7 @@ La soluzione e':
 
 La procedura, con riferimento a mingwin, e' descritta anche [in stackoverflow](http://stackoverflow.com/questions/2281514/how-to-hide-command-prompt-for-my-windows-gtk-apps) 
 
-In dub si puo' usare per 32bit:
+In dub si puo' usare per 32bit (vedi ad esempio [dtk](https://github.com/AndrejMitrovic/dtk/blob/master/dub.json):
 ```json
  "dflags-windows-x86": ["-L/SUBSYSTEM:WINDOWS:5.01"],
 ```
@@ -81,3 +81,7 @@ Come descritto  nelle [note a Win32](Win32 notes), vi sono diversi posti da cui 
 Il sito ufficiale di GTK+ contiene ancora la versione 3.6, il sito di GtkD contiene la versione 3.10 con il bug sulle HeaderBar.
 L'installazione piu' aggiornata e' quella di [Gnome 32bit] (http://win32builder.gnome.org/). 
 Basta scompattare da qualche parte (es `c:\gtk3`) e quindi aggiungere il percorso al path come descritto [qui](http://www.gtk.org/download/win32_tutorial.php)
+
+# Riferimenti
+* [Win32 notes](Win32 notes)
+* [Win64 Notes](Win64 Notes)
