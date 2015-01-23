@@ -1,14 +1,14 @@
-## Linguaggio
-* [Array of void](Array-of-void)
-* Assert versus enforce
-* Conditional compilation
-* Configuration file format
-* Contract and enforce
-* Dejector annoted
-* instanceof?
-* Signal e o event
-* String empty or null
-* Using GDC compiler
+* Linguaggio
+ * [Array of void](Array-of-void)
+ * [Assert vs enforce](Assert versus enforce)
+ * [Compilazione condizionale](Conditional compilation)
+ * [File di configurazione](Configuration file format)
+ * Contract and enforce
+ * Dejector annoted
+ * instanceof?
+ * [Segnali e/o eventi](Signal e o event)
+ * [Stringa empty o null](String empty or null)
+ * Using GDC compiler
 
 ## Windows 
 * [Using external libraries on Win32](Using external libraries on Win32)
@@ -19,9 +19,7 @@
 * [Using external libraries on Win32](Using external libraries on Win32)
 * [SQLite drivers](SQLite drivers)
 * [PostgreSQL drivers](PostgreSQL drivers)
-* [Using external libraries on Win32](Using external libraries on Win32)
 
 ## Gtk
-* GtkD basic compilation
-
+* [Compilazione di GtkD] (GtkD basic compilation)
 
