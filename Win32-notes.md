@@ -1,5 +1,5 @@
 # Compilazione con make
-Gli strumenti necessari sono
+Gli strumenti necessari sono:
 * [GNU CoreUtils](http://www.gnu.org/software/coreutils/)
 * [GNU make](http://gnuwin32.sourceforge.net/packages/make.htm)
 * [Gtk runtime 32bit](http://master.dl.sourceforge.net/project/gtkd-packages/gtk3-runtime/gtk3-runtime_3.10.6_32-bit.exe)
@@ -36,3 +36,12 @@ Per disabilitare in DUB vedere il [dub di DFL](https://github.com/rahim14/DFL/bl
 
 # Utilizzo
 Installare Gtk runtime
+
+# Gtk Runtime
+E' scaricabile da diversi siti:
+
+* [sourceforge GTK+ 3.10.6](http://sourceforge.net/projects/gtkd-packages/files/gtk3-runtime/)
+* [gtkd (come sourceforge)](http://gtkd.org/download.html)
+* [tarniko GTK+ 3.6.4](http://www.tarnyko.net/dl/)
+* [Sito GTK+ 3.6.4 32 bit](http://www.gtk.org/download/win32.php)
+* [Sito GTK+ 3.6.4 64 bit](http://www.gtk.org/download/win64.php)
