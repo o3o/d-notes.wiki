@@ -18,7 +18,6 @@ $ git clone https://github.com/gtkd-developers/GtkD.git
 $ cd GtkD
 $ make
 ```
-
 una volta compilato si puo' includere la libreria libgtkd-2.a e passare al linker la libreria libdl mediante l'opzione `-L-ldl`. 
 
 Inoltre si deve indicare dove sono i sorgenti di GtkD mediante l'opzione `-I`
@@ -45,9 +44,7 @@ LDFLAGS = -L-ldl
 ## Make in Windows
 TO Do
 
-# Esecuzione in Windows
-E' descritta 
-
+# Probemi con Windows
 ## Prompt di DOS
 All'avvio compare sempre sullo sfondo il prompt di dos.
 Dal [forum](http://forum.dlang.org/post/orqbdfkqmoeahgcoztkj@forum.dlang.org)
@@ -65,3 +62,6 @@ La procedura, con riferimento a mingwin, e' descritta anche [in stackoverflow](h
 ### Riferimenti
 * [How to disable the DOS window at the start of my program on D](http://forum.dlang.org/post/oyzeygslxcxayagmgmba@forum.dlang.org)
 * [Hide console of gui program coded by gtkD](http://forum.dlang.org/post/xkvdpdsfzevanucrgkud@forum.dlang.org)
+
+## GTK3 HeaderBar sample fails under Windows
+E' descritto in [Vala list](https://mail.gnome.org/archives/vala-list/2014-January/msg00047.html) e accade in Win7 32 bit. 
