@@ -12,11 +12,16 @@ Basta aggiungere
 ```
 
 ## Make in Linux
-E' necessario prima scaricare e compilare gtkD
+E' necessario prima scaricare e compilare gtkD. Con make
+
 ```bash
 $ git clone https://github.com/gtkd-developers/GtkD.git
 $ cd GtkD
-$ make
+$ make gtkd
+```
+mentre con [dub](https://github.com/gtkd-developers/GtkD/issues/76):
+```
+$ dub build gtk-d:gtkd
 ```
 una volta compilato si puo' includere la libreria libgtkd-2.a e passare al linker la libreria libdl mediante l'opzione `-L-ldl`. 
 
