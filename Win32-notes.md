@@ -1,8 +1,16 @@
 # Compilazione con make
 Gli strumenti necessari sono:
-* [GNU CoreUtils](http://www.gnu.org/software/coreutils/)
 * [GNU make](http://gnuwin32.sourceforge.net/packages/make.htm)
-* [Gtk runtime 32bit](http://master.dl.sourceforge.net/project/gtkd-packages/gtk3-runtime/gtk3-runtime_3.10.6_32-bit.exe)
+* [Gtk runtime 32bit](http://master.dl.sourceforge.net/project/gtkd-packages/gtk3-runtime/gtk3-
+runtime_3.10.6_32-bit.exe)
+* [GNU CoreUtils](http://www.gnu.org/software/coreutils/) (*opzionale*)
+
+## Installazione di make
+Il make di DigitalMars installato con D sembra avere dei problemi.
+Quindi
+* scaricare [GNU make](http://gnuwin32.sourceforge.net/packages/make.htm)
+* installarlo ad es. in `c:\Program files\GnuWin32`
+* rinominare `C:\D\dmd2\windows\bin\make.exe` in `C:\D\dmd2\windows\bin\make_dm.exe`
 
 # Compilazione con dub
 Se compare:
