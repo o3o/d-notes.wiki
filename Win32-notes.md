@@ -55,5 +55,6 @@ E' scaricabile da diversi siti:
 * [Sito GTK+ 3.6.4 32 bit](http://www.gtk.org/download/win32.php)
 * [Sito GTK+ 3.6.4 64 bit](http://www.gtk.org/download/win64.php)
 * [tarniko GTK+ 3.6.4](http://www.tarnyko.net/dl/)
+
 ## Versioni beta
 * [Gnome 32bit] (http://win32builder.gnome.org/) Questa versione ha problemi nella visualizzazione immagini
