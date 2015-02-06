@@ -82,10 +82,8 @@ Si risolve installando la [versione di debug](http://win32builder.gnome.org/gtk+
 Comunque la X sul lato destro e' visualizzata male (come icona mancante)
 
 # Installazione del runtime 32bit
-Come descritto  nelle [note a Win32](Win32 notes), vi sono diversi posti da cui scaricare il runtime. 
-Il sito ufficiale di GTK+ contiene ancora la versione 3.6, il sito di GtkD contiene la versione 3.10 con il bug sulle HeaderBar.
-L'installazione piu' aggiornata e' quella di [Gnome 32bit] (http://win32builder.gnome.org/). 
-Basta scompattare da qualche parte (es `c:\gtk3`) e quindi aggiungere il percorso al path come descritto [qui](http://www.gtk.org/download/win32_tutorial.php)
+
+Come descritto nel sito [gtkD](http://gtkd.org/download.html), la versione gtkD 2.4.2 utilizza in Windows gtk+ 3.8.1  che pero' contiene un bug sulle HeaderBar. 
 
 # Riferimenti
 * [Win32 notes](Win32 notes)
