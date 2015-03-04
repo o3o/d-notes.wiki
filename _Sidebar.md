@@ -7,7 +7,7 @@
  * [Compilazione condizionale](Conditional compilation)
  * [File di configurazione](Configuration file format)
  * [Contract ed enforce] (Contract and enforce)
- * [Implentazione di `instanceof`](instanceof?)
+ * [Implementazione di `instanceof`](https://github.com/o3o/d-notes/wiki/instanceof%3F)
  * [Segnali e/o eventi](Signal e o event)
  * [Stringa empty o null](String empty or null)
  * [Compilatore GDC](Using GDC compiler)
