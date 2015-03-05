@@ -31,6 +31,7 @@ e quindi:
 ```
 implib /s libpq.lib libpq.dll 
 ```
+oppure scaricarlo direttamente dal sito di [Adam Ruppe](http://arsdnet.net/dcode/pq.lib)
 
 ### Compilare con make
 Il file `libpq.lib` va passato al compilatore come qualunque altra libreria.
@@ -59,7 +60,7 @@ Il file `postgresql.d` di arsd contiene
 ```
 pragma(lib, "pq");
 ```
-e quando si compila per windows il linker genera un warning. Basta toglirlo oppure 
+e quando si compila per windows il linker genera un warning. Basta toglierlo oppure 
 ```
 version(linux) {
 pragma(lib, "pq");
@@ -67,4 +68,5 @@ pragma(lib, "pq");
 ```
 
 ## Riferimenti
-[Elenco nel forum](http://forum.dlang.org/thread/qphehyxbbvbmixrreado@forum.dlang.org)
+- [Elenco nel forum](http://forum.dlang.org/thread/qphehyxbbvbmixrreado@forum.dlang.org)
+- [Post di Ruppe](http://forum.dlang.org/post/kmuxwgxpkcgqcyyrrpee@forum.dlang.org)
