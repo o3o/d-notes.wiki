@@ -7,6 +7,7 @@ db 	      | 0.1.3  |                |   |     |vedi db-postgresql
 dpq2 	      | 0.1.0  | Anton Gushcha (denizzzka)|   |     |Abbandonato in favore di [pgator](https://github.com/DSoftOut/pgator-backend)
 [ddbc](https://github.com/buggins/ddbc) 	      | 0.2.10 | Vadim Lopatin (buggins)               |   |     |Non mi piace il codice (contiene comunque libpq.lib per windows)
 arsd          |        | Adam Ruppe    | W |     |Si copiano i files
+[derelict](https://github.com/DerelictOrg/DerelictPQ)          |        | Anton Gushcha    | W |     |
 
 * **N** Nativo
 * **W** Wrapper a libpq
