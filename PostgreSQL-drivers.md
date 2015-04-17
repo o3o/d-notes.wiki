@@ -8,6 +8,9 @@ dpq2 	      | 0.1.0  | Anton Gushcha (denizzzka)|   |     |Abbandonato in favore
 [ddbc](https://github.com/buggins/ddbc) 	      | 0.2.10 | Vadim Lopatin (buggins)               |   |     |Non mi piace il codice (contiene comunque libpq.lib per windows)
 [arsd](https://github.com/adamdruppe/arsd)          |        | Adam Ruppe    | W |     |Si copiano i files
 [derelict](https://github.com/DerelictOrg/DerelictPQ)          |        | Anton Gushcha    | W |     |
+[psql-native](https://github.com/yazd/psql-native)          |        | Yazan Dabain    | N |     | Usa vibed
+
+
 
 * **N** Nativo
 * **W** Wrapper a libpq
