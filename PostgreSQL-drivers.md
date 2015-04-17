@@ -1,4 +1,4 @@
-## Progetti disponibili
+# Progetti disponibili
 Package       |	Vers.  | Auth           |   |Win?| Desc
 --------------|--------|----------------|---|-----|--------------------
 [db-postgresql](https://github.com/anton-dutov/db-postgresql) |	0.1.12 | Anton Dutov    | W |     | Associato con il pacchetto db
@@ -12,18 +12,31 @@ arsd          |        | Adam Ruppe    | W |     |Si copiano i files
 * **N** Nativo
 * **W** Wrapper a libpq
 
-## Compilare per Win32
-La [procedura](https://github.com/o3o/d-notes/wiki/Using-external-libraries-on-Win32) e':
-* Recuperare le librerie `libpq.dll` e `libint.dll`
-* Ottenere l'_import library_  libpq.lib con implib
-* Inglobare libpq.lib nel sorgente
+# Utilizzo della libreria esterna in Win32
+Per usare postgresql in Win32 sono necessarie due librerie originali 
+*  `libpq.dll` 
+*  `libint.dll`
 
-### Recuperare la libreria
-* Adam Ruppe nel [forum](http://forum.dlang.org/post/kmuxwgxpkcgqcyyrrpee@forum.dlang.org) fornisce la [libreria](http://arsdnet.net/dcode/pq.lib) gia' convertita.
-* Da [buggins](https://github.com/buggins/ddbc): forse e' gia' convertito in COFF
+e la _import library_  
+* libpq.lib
+
+Tutte e tre sono disponibili gia' pronte in [psql_arsd](https://github.com/o3o/d-notes/tree/master/psql_arsd/lib)
+
+La [procedura completa](https://github.com/o3o/d-notes/wiki/Using-external-libraries-on-Win32) e':
+
+1. Recuperare le librerie originali di postgresql `libpq.dll` e `libint.dll`
+2. Ottenere l'_import library_  libpq.lib con implib
+3. Inglobare libpq.lib nel sorgente
+
+Vediamolo passo passo.
+
+## 1. Recuperare le librerie
 * Dall'installazione di pgadmin (C:\Program Files\pgAdmin III\1.18\libpq.dll): e' statica o dinamica?
+* Da [buggins](https://github.com/buggins/ddbc): forse e' gia' convertito in COFF
 
-### Ottenere import library
+## 2. Ottenere import library
+Si puo' creare manualmente oppure utilizzare quella preconfezionata di Adam Ruppw
+### Generazione manuale
 Si deve usare implib da _Basic Utilities Package_:
 ```
 implib [switches] libfile [ dllfile | deffile ]
@@ -32,20 +45,21 @@ e quindi:
 ```
 implib /s libpq.lib libpq.dll 
 ```
-oppure scaricarlo direttamente dal sito di [Adam Ruppe](http://arsdnet.net/dcode/pq.lib)
+### Preconfezionata
+Adam Ruppe nel [forum](http://forum.dlang.org/post/kmuxwgxpkcgqcyyrrpee@forum.dlang.org) indica come scaricare dal suo [sito](http://arsdnet.net/dcode/pq.lib) la [libreria](http://arsdnet.net/dcode/pq.lib) gia' convertita.
 
-### Compilare con make
+## 3. Inglobare libpq.lib nel sorgente
+### Con make
 Il file `libpq.lib` va passato al compilatore come qualunque altra libreria.
 Ad esempio usando arsd:
 ```
 dmd src/arsd/*.d src/<myprj>/*.d libpq.lib -oftesr.exe
 ```
-Infine  si deve copiare `libpq.dll` e `libint.dll` nella directory dell'eseguibile.
 In Win32 Mars fornisce gia' un `make` ma non va tanto bene,  [GNu make ](http://gnuwin32.sourceforge.net/packages/make.htm) e' migliore.
 
+Infine  si deve copiare `libpq.dll` e `libint.dll` nella directory dell'eseguibile.
 
-
-### Compilare con dub
+### Con dub
 Si dovrebbe aggiungere al file dub
 ```json
 "libs-posix": ["pq"],
@@ -56,7 +70,7 @@ pero' non sembra funzionare.
 
 (vedi [forum](http://forum.rejectedsoftware.com/groups/rejectedsoftware.dub/thread/799/) ed esempio)
 
-### Nota per arsd
+## Nota per arsd
 Il file `postgresql.d` di arsd contiene
 ```
 pragma(lib, "pq");
@@ -68,6 +82,6 @@ pragma(lib, "pq");
 }
 ```
 
-## Riferimenti
+# Riferimenti
 - [Elenco nel forum](http://forum.dlang.org/thread/qphehyxbbvbmixrreado@forum.dlang.org)
 - [Post di Ruppe](http://forum.dlang.org/post/kmuxwgxpkcgqcyyrrpee@forum.dlang.org)
