@@ -20,7 +20,7 @@ Per usare postgresql in Win32 sono necessarie due librerie originali
 e la _import library_  
 * libpq.lib
 
-Tutte e tre sono disponibili gia' pronte in [psql_arsd](https://github.com/o3o/d-notes/tree/master/psql_arsd/lib)
+Tutte e tre sono disponibili gia' pronte in [psql_arsd](https://github.com/o3o/d-notes/tree/master/psql_arsd/lib32)
 
 La [procedura completa](https://github.com/o3o/d-notes/wiki/Using-external-libraries-on-Win32) e':
 
