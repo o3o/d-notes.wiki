@@ -88,3 +88,4 @@ Come descritto nel sito [gtkD](http://gtkd.org/download.html), la versione gtkD 
 # Riferimenti
 * [Win32 notes](Win32 notes)
 * [Win64 Notes](Win64 Notes)
+* [Gtk runtime per Windows](Gtk runtime per Windows)
