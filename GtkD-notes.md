@@ -76,15 +76,6 @@ e per il 64bit:
 * [How to disable the DOS window at the start of my program on D](http://forum.dlang.org/post/oyzeygslxcxayagmgmba@forum.dlang.org)
 * [Hide console of gui program coded by gtkD](http://forum.dlang.org/post/xkvdpdsfzevanucrgkud@forum.dlang.org)
 
-## Errore con HeaderBar
-E' descritto in [Vala list](https://mail.gnome.org/archives/vala-list/2014-January/msg00047.html) e accade in Win7 32 bit: se una applicazione ha un oggetto HeaderBar si generara un errore.
-Si risolve installando la [versione di debug](http://win32builder.gnome.org/gtk+-bundle_CONTINUOUS_DEBUG-20131211_win32.zip). 
-Comunque la X sul lato destro e' visualizzata male (come icona mancante)
-
-# Installazione del runtime 32bit
-
-Come descritto nel sito [gtkD](http://gtkd.org/download.html), la versione gtkD 2.4.2 utilizza in Windows gtk+ 3.8.1  che pero' contiene un bug sulle HeaderBar. 
-
 # Riferimenti
 * [Win32 notes](Win32 notes)
 * [Win64 Notes](Win64 Notes)
