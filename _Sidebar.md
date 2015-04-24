@@ -25,7 +25,7 @@
 
 * Gtk
  * [Note su GtkD] (GtkD notes)
- * [Gtk Runtime per Windows] (Gtk Runtime per Windows)
+ * [Runtime per Windows] (Gtk Runtime per Windows)
 
 * Librerie varie
  * [protobuf in D](protobuf in D)
