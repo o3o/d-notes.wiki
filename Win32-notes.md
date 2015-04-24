@@ -1,8 +1,7 @@
 # Compilazione con make
 Gli strumenti necessari sono:
 * [GNU make](http://gnuwin32.sourceforge.net/packages/make.htm)
-* [Gtk runtime 32bit](http://master.dl.sourceforge.net/project/gtkd-packages/gtk3-runtime/gtk3-
-runtime_3.10.6_32-bit.exe)
+* [Gtk runtime 32bit](Gtk Runtime per Windows)
 * [GNU CoreUtils](http://www.gnu.org/software/coreutils/) (*opzionale*)
 
 ## Installazione di make
@@ -20,7 +19,8 @@ the application failed to initialize properly 0xc0150002
 
 e' necessario installare [Visual C++ 2005 and 2008 redistributable](http://www.microsoft.com/en-us/download/details.aspx?id=5638)
 
-# Nascondere la console
+# Note
+## Nascondere la console
 In winXP all'avvio compare la console.
 
 Dal [forum](http://forum.dlang.org/post/orqbdfkqmoeahgcoztkj@forum.dlang.org)
@@ -37,10 +37,6 @@ La procedura, con riferimento a mingwin, e' descritta anche [in stackoverflow](h
 
 Per disabilitare in DUB vedere il [dub di DFL](https://github.com/rahim14/DFL/blob/master/example/dub.json)
 
-## Riferimenti
+# Riferimenti
 * [How to disable the DOS window at the start of my program on D](http://forum.dlang.org/post/oyzeygslxcxayagmgmba@forum.dlang.org)
 * [Hide console of gui program coded by gtkD](http://forum.dlang.org/post/xkvdpdsfzevanucrgkud@forum.dlang.org)
-
-
-# Utilizzo
-Installare Gtk runtime
