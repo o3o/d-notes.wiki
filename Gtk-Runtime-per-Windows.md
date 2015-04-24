@@ -12,6 +12,7 @@ E' scaricabile da diversi siti:
 * [sourceforge GTK+ 3.10.6](http://sourceforge.net/projects/gtkd-packages/files/gtk3-runtime/)
 * [Gnome 32bit] (http://win32builder.gnome.org/) Questa versione ha problemi nella visualizzazione immagini.
 
+# Problemi
 ## Errore con HeaderBar
 E' descritto in [Vala list](https://mail.gnome.org/archives/vala-list/2014-January/msg00047.html) e accade in Win7 32 bit: se una applicazione ha un oggetto HeaderBar si genera un errore.
 Si risolve installando la [versione di debug](http://win32builder.gnome.org/gtk+-bundle_CONTINUOUS_DEBUG-20131211_win32.zip). 
