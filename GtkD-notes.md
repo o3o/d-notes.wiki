@@ -1,35 +1,40 @@
-# Compilazione di progetti con gtkD
-Vi sono due possibilita' per compilare un progetto con Gtk (come del resto per ogni altro progetto)
-* Usare Dub
-* Usare make
-
-## Dub
-Basta aggiungere
-```json
-"dependencies": {
-    "gtk-d:gtkd": ">=2.4.0"
-}
-```
-
-## Make in Linux
-E' necessario prima scaricare e compilare gtkD. Con make
+# Compilazione gtkD
+E' necessario scaricare e compilare gtkD:
 
 ```bash
 $ git clone https://github.com/gtkd-developers/GtkD.git
 $ cd GtkD
+
+Per compilare con make
+```
 $ make gtkd
 ```
 mentre con [dub](https://github.com/gtkd-developers/GtkD/issues/76):
 ```
 $ dub build gtk-d:gtkd
 ```
-una volta compilato si puo' includere la libreria libgtkd-2.a e passare al linker la libreria libdl mediante l'opzione `-L-ldl`. 
 
+# Compilazione di progetti con gtkD
+Vi sono due possibilita' per compilare un progetto con Gtk (come del resto per ogni altro progetto)
+* Usare Dub 
+* Usare make
+
+## Linux
+### Dub
+Basta aggiungere
+```json
+"dependencies": {
+    "gtk-d:gtkd": "~>3.1.2"
+}
+```
+
+### Make
+Si puo' includere la libreria libgtkd-3.a e passare al linker la libreria `libdl` mediante l'opzione `-L-ldl`. 
 Inoltre si deve indicare dove sono i sorgenti di GtkD mediante l'opzione `-I`
 
 Il comando e' del tipo:
 ```bash
-$ dmd *.d /home/o3o/d/GtkD/libgtkd-2.a 
+$ dmd *.d /home/o3o/d/GtkD/libgtkd-3.a 
   -I/home/o3o/d/GtkD/src 
   -L-ldl 
   -ofbin/hello
@@ -39,15 +44,24 @@ Nel makefile si deve quindi indicare
 
 ```makefile
 ## libreria da includere
-LIB += $(D_DIR)/GtkD/libgtkd-2.a
+LIB += $(D_DIR)/GtkD/libgtkd-3.a
 ## percorso dei sorgenti
 INCLUDES += -I$(D_DIR)/GtkD/src
 ## opzioni per il linker
 LDFLAGS = -L-ldl
 ```
 
-## Make in Windows
-TO Do
+## Windows
+### Dub
+Basta aggiungere
+```json
+"lflags-windows": ["/subsystem:windows"],
+"dependencies": {
+    "gtk-d:gtkd": "~>3.1.2"
+}
+```
+### Make
+
 
 # Problemi con Windows
 ## Prompt di DOS
