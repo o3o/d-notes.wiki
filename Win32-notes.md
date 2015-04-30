@@ -17,7 +17,9 @@ Se compare:
 the application failed to initialize properly 0xc0150002
 ```
 
-e' necessario installare [Visual C++ 2005 and 2008 redistributable](http://www.microsoft.com/en-us/download/details.aspx?id=5638)
+e' necessario installare *Visual C++ 2005 and 2008 redistributable*
+* [Versione 2005](http://www.microsoft.com/en-us/download/details.aspx?id=5638)
+* [Versione 2010](http://www.microsoft.com/en-us/download/details.aspx?displaylang=en&id=5555)
 
 # Note
 ## Nascondere la console
