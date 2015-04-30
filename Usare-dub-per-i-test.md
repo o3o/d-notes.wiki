@@ -1,6 +1,6 @@
-Per usare  [travis](https://travis-ci.org/) e' necessassario che dub sia in grado di eseguire gli unittest con [unit-thread]
+Per usare  [travis](https://travis-ci.org/) e' necessassario che dub sia in grado di eseguire gli unittest con [unit-thread](https://github.com/atilaneves/unit-threaded)
 
-Per fare cio' e' necessario aggiungere al file `dub.json` una configurazione `unittst
+Per fare cio' e' necessario aggiungere al file `dub.json` una configurazione `unittest`
 ```json
  "configurations": [
         {
