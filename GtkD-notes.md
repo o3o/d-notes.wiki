@@ -4,6 +4,7 @@ E' necessario scaricare e compilare gtkD:
 ```bash
 $ git clone https://github.com/gtkd-developers/GtkD.git
 $ cd GtkD
+```
 
 Per compilare con make
 ```
@@ -61,7 +62,7 @@ Basta aggiungere
 }
 ```
 ### Make
-
+'''TO DO'''
 
 # Problemi con Windows
 ## Prompt di DOS
