@@ -11,6 +11,7 @@
  * [Segnali e/o eventi](Signal e o event)
  * [Stringa empty o null](String empty or null)
  * [Compilatore GDC](Using GDC compiler)
+ * [Espressione `is`](is-expression-and-is-operator)
 
 * Windows 
  * [Using external libraries on Win32](Using external libraries on Win32)
