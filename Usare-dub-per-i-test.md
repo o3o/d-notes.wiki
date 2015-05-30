@@ -1,6 +1,7 @@
-Per usare  [travis](https://travis-ci.org/) e' necessassario che dub sia in grado di eseguire gli unittest con [unit-thread](https://github.com/atilaneves/unit-threaded)
+Per usare  [travis](https://travis-ci.org/) e' necessario che dub sia in grado di eseguire gli unittest con [unit-thread](https://github.com/atilaneves/unit-threaded).
 
-Per fare cio' e' necessario aggiungere al file `dub.json` una configurazione `unittest`
+Per fare cio' e' necessario aggiungere al file `dub.json` una configurazione `unittest`:
+
 ```json
  "configurations": [
         {
@@ -22,9 +23,14 @@ Per fare cio' e' necessario aggiungere al file `dub.json` una configurazione `un
    ]
 
 ```
-Per eseguirlo
+Per eseguirlo:
 ```
 dub test --config=unittest
+```
+
+o anche semplicemente:
+```
+dub test
 ```
 
 Tratto da [photo-sort](https://github.com/johbo/photo-sort/blob/master/dub.json).
