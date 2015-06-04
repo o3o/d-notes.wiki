@@ -23,6 +23,7 @@
  * [Using external libraries on Win32](Using external libraries on Win32)
  * [SQLite drivers](SQLite drivers)
  * [PostgreSQL drivers](PostgreSQL drivers)
+ * [Derelict MQTT](Derelict MQTT)
 
 * Gtk
  * [Note su GtkD] (GtkD notes)
@@ -33,3 +34,4 @@
  * [DGui versus DFL](DGui versus DFL)
  * [Dejector annoted](Dejector annoted)
  * [Usare dub per i test] (Usare dub per i test)
+ * [Derelict](Derelict)
