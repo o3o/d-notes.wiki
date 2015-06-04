@@ -58,12 +58,12 @@ Questo consente a una singola libreria di essere condivisa da più applicazioni,
 
 Per contro  significa anche che la libreria condivisa deve essere disponibile sul sistema dell'utente finale nel percorso di ricerca delle librerie di sistema.
 
-**dynamic loading** come *dynamic linking* utilizza le librerie condivise, ma non vi è alcun *link step* dopo la compilazione. 
+**dynamic loading** come *dynamic linking* utilizza le librerie condivise, ma non vi è alcun *fase di link step* dopo la compilazione. 
 Invece, le librerie condivise vengono caricate manualmente dall'eseguibile in fase di esecuzione. 
 
-Per essere chiari, il collegamento dinamico ha una dipendenza *link-time* quando l'eseguibile finale viene generato, il sistema operativo caricherà le pertinenti librerie condivise in fase di esecuzione
+Per essere chiari, il collegamento dinamico ha una dipendenza nella fase *link* (*link-time*) dalla libreria, quando l'eseguibile finale viene generato; il sistema operativo poi caricherà le pertinenti librerie condivise in fase di esecuzione
 
-Il *dynamic loading* non ha dipendenza *link-time* e l'eseguibile può essere generato dal linker senza che siano presenti nel sistema le librerie condivise.
+Il *dynamic loading* non invece  dipendenze nella fase di link e l'eseguibile può essere generato dal linker senza che siano presenti nel sistema le librerie condivise.
 
 Affinche' il caricamento dinamico possa funzionare, il programma deve fare uso di API specifiche per il SO usato (o wrapper di terze parti) per caricare le librerie condivise nello spazio di memoria del processo e per assegnare i simboli della libreria a puntatori dichiarati per tale scopo.
 
@@ -74,3 +74,5 @@ Oltre a eliminare le dipendenze link-time, un altro vantaggio di questo approcci
 
 # Riferimenti
 * [Pagina ufficiale](http://derelictorg.github.io/)
+* [Wiki di DerelictUtil](https://github.com/DerelictOrg/DerelictUtil/wiki)
+
