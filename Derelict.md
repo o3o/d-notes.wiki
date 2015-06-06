@@ -72,6 +72,24 @@ La libreria condivisa deve essere comunque disponibile sul sistema dell'utente f
 
 Oltre a eliminare le dipendenze link-time, un altro vantaggio di questo approccio è che consente a diverse implementazioni di interfaccia di una libreria condivisa di essere facilmente scambiati in fase di esecuzione.
 
+
+# Compilare con make
+Scaricare e compilare i componenti necessari, 
+```
+git clone https://github.com/DerelictOrg/DerelictUtil.git
+dub build
+```
+
+quindi linkare in make 
+
+```makefile
+# DerelictUtil
+# https://github.com/DerelictOrg/DerelictUtil
+LIB += $(D_DIR)/DerelictUtil/lib/libDerelictUtil.a
+DCFLAGS_IMPORT += -I$(D_DIR)/DerelictUtil/source
+DCFLAGS_LINK += $(LINKERFLAG)-ldl
+
+```
 # Riferimenti
 * [Pagina ufficiale](http://derelictorg.github.io/)
 * [Wiki di DerelictUtil](https://github.com/DerelictOrg/DerelictUtil/wiki)
