@@ -39,4 +39,48 @@ e' strano:
 
 Sembra che i bytes non siano posizionati nel posto corretto.
 
+In realta', come descritto nella [documentazione](http://dlang.org/attribute.html#align)
 
+> l' allineamento per i campi di un aggregato non influenza l'allineamento dell'aggregato stesso - 
+> che è invece influenzato dall'impostazione dell' `align` esterno dell'aggregato.
+
+Infatti 
+```
+struct Y {
+ ...
+```
+
+e' equivalente a 
+```
+align(4) struct Y {
+ ...
+```
+ed e' intera struttura allineata per 4, ad esempio
+```
+struct YY {
+  Y x;
+  Y y;
+}
+```
+
+ 0   | 1   | 2   | 3   
+ --- | --- | --- | --- 
+ x.a   | #   | #   | #   
+ b   | b   | b   | b   
+ c   | d   | #   | #
+ y.a   | #   | #   | #   
+ b   | b   | b   | b   
+ c   | d   | #   | #
+
+Se invece si scrive
+
+```
+struct Y_4 {
+   align(4):
+   char a;// pos. all'offset 0
+   int b; // pos. all'offset 4
+   char c;// pos. all'offset 8
+   char d;// pos. all'offset 12? adesso si!
+}
+```
+allora sono i campi interni allineati per 4
