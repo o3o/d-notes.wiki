@@ -84,3 +84,6 @@ struct Y_4 {
 }
 ```
 allora sono i campi interni allineati per 4
+
+## Riferimenti
+* [forum](http://forum.dlang.org/post/fxdsmquemcuxmjmxxohk@forum.dlang.org)
